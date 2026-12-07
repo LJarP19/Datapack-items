@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:netherite_sword",
+  "components": {
+    "minecraft:item_name": {"text": "Espada de rubí", "color": "red"},
+    "minecraft:max_damage": 3500,
+    "minecraft:enchantment_glint_override": true
+  },
+  "creative_tabs": "minecraft:combat"
+}

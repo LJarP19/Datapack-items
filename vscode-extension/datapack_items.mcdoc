@@ -1,0 +1,10 @@
+use ::java::world::component::DataComponentPatch
+
+dispatch minecraft:resource[item] to struct DatapackItem {
+    /// Existing item whose behavior and defaults will be inherited.
+    parent?: #[id="item"] string,
+    /// Minecraft component patch, including inherited components to remove.
+    components?: DataComponentPatch,
+    /// Creative tab ID or list of IDs. Defaults to minecraft:building_blocks.
+    creative_tabs?: (#[id="creative_mode_tab"] string | [#[id="creative_mode_tab"] string]),
+}

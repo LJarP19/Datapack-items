@@ -1,0 +1,41 @@
+{
+  "name": "datapack-items-spyglass",
+  "publisher": "local-datapacks",
+  "displayName": "Datapack Items for VS Code",
+  "description": "Datapack Items JSON support powered by the installed Spyglass language server.",
+  "version": "1.2.0",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "main": "./dist/extension.js",
+  "categories": [
+    "Programming Languages"
+  ],
+  "contributes": {
+    "jsonValidation": [
+      {
+        "fileMatch": [
+          "**/data/*/items/**/*.json"
+        ],
+        "url": "./item.schema.json"
+      }
+    ]
+  },
+  "activationEvents": [
+    "workspaceContains:**/data/*/items/**/*.json",
+    "onLanguage:json",
+    "onLanguage:mcfunction"
+  ],
+  "extensionDependencies": [
+    "spgoding.datapack-language-server"
+  ],
+  "scripts": {
+    "build": "esbuild extension.js --bundle --platform=node --external:vscode --outfile=dist/extension.js && python package.py"
+  },
+  "dependencies": {
+    "vscode-languageclient": "9.0.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12"
+  }
+}

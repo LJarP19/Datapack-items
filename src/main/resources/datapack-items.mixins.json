@@ -1,0 +1,18 @@
+{
+	"required": true,
+	"package": "com.ljp.datapackitems.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+		"DataComponentInitializersAccessor",
+		"DataComponentInitializerEntryAccessor",
+		"DataComponentMapBuilderAccessor",
+		"MappedRegistryAccessor",
+		"WorldLoaderMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

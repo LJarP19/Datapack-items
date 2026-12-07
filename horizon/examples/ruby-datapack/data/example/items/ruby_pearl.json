@@ -1,0 +1,8 @@
+{
+  "parent": "ender_pearl",
+  "components": {
+    "minecraft:item_name": {"text": "Perla de rubí", "color": "red"},
+    "minecraft:max_stack_size": 32
+  },
+  "creative_tabs": []
+}

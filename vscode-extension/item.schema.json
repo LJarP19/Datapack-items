@@ -1,0 +1,71 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Datapack Items",
+  "type": "object",
+  "properties": {
+    "parent": {
+      "description": "Ítem registrado del que se heredan comportamiento y componentes.",
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^(?:[a-z0-9_.-]+:)?[a-z0-9_./-]+$"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": "minecraft:stick"
+    },
+    "components": {
+      "description": "Componentes que sobrescriben los valores heredados.",
+      "type": [
+        "object",
+        "null"
+      ],
+      "default": {}
+    },
+    "creative_tabs": {
+      "description": "Pestaña o lista de pestañas creativas. Si se omite, usa Bloques de construcción.",
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^(?:[a-z0-9_.-]+:)?[a-z0-9_./-]+$",
+          "examples": [
+            "minecraft:building_blocks",
+            "minecraft:colored_blocks",
+            "minecraft:natural_blocks",
+            "minecraft:functional_blocks",
+            "minecraft:redstone_blocks",
+            "minecraft:tools_and_utilities",
+            "minecraft:combat",
+            "minecraft:food_and_drinks",
+            "minecraft:ingredients",
+            "minecraft:spawn_eggs",
+            "minecraft:operator_utilities"
+          ]
+        },
+        {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^(?:[a-z0-9_.-]+:)?[a-z0-9_./-]+$"
+          }
+        }
+      ],
+      "default": "minecraft:building_blocks"
+    }
+  },
+  "defaultSnippets": [
+    {
+      "label": "Ítem de Datapack Items",
+      "body": {
+        "parent": "${1:minecraft:stick}",
+        "components": {
+          "minecraft:item_name": "${2:Nuevo ítem}"
+        },
+        "creative_tabs": "${3:minecraft:ingredients}"
+      }
+    }
+  ],
+  "additionalProperties": false
+}

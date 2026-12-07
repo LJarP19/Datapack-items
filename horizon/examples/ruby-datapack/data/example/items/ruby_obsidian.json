@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:obsidian",
+  "components": {
+    "minecraft:item_name": {"text": "Obsidiana de rubí", "color": "red"}
+  }
+}

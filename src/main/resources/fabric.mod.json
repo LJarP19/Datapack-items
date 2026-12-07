@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "datapack-items",
+	"version": "${version}",
+	"name": "Datapack Items",
+	"description": "Datapack Items is a library for creating real Minecraft items from JSON data files. Other mods can depend on it and define items through their own data/<namespace>/items/ resources, using native Minecraft components, Creative inventory tabs, and custom components provided by other mods.",
+	"authors": [
+		"LJaredP"
+	],
+	"contact": {
+		"homepage": "https://www.curseforge.com/minecraft/mc-mods/datapack-items",
+		"sources": "https://github.com/LJarP19/Datapack-items"
+	},
+	"license": "CC0-1.0",
+	"icon": "icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.ljp.datapackitems.DatapackItems"
+		]
+	},
+	"mixins": [
+		"datapack-items.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
